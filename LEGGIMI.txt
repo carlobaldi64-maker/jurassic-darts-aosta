@@ -1,0 +1,19 @@
+JURASSIC DARTS AOSTA - PWA per iPhone e iPad
+
+Contenuto pronto per hosting statico HTTPS:
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon-192.png e icon-512.png
+
+PUBBLICAZIONE
+Caricare tutti i file nella cartella principale (root) di un hosting statico HTTPS. Non rinominare i file e mantenere la stessa cartella.
+
+INSTALLAZIONE iPhone/iPad
+1. Aprire l'indirizzo HTTPS in Safari.
+2. Toccare Condividi.
+3. Scegliere Aggiungi alla schermata Home.
+4. Confermare Aggiungi.
+
+NOTE
+Questa è una prima versione prototipale da collaudare con partite di prova. I dati sono locali al singolo dispositivo e non si sincronizzano automaticamente tra iPhone e iPad. Il punteggio manuale non può ricostruire la sequenza delle tre freccette: usare il bersaglio virtuale quando serve il controllo preciso della chiusura. Verificare sempre le regole durante il collaudo.
